@@ -5,6 +5,7 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import dotenv from 'dotenv';
 import Form from '../models/Form.js'
+import  EditProfileModel from '../models/EditProfile.js'
 dotenv.config();
 
 
@@ -37,7 +38,6 @@ export const Sendotp = async (req, res, next) => {
     next(error);
   }
 };
-
 
 export const VerifyOTP = async (req, res, next) => {
   try {
@@ -156,3 +156,31 @@ export const getLatestImage = async (req, res) => {
     res.status(500).json({ error: 'Server error' });
   }
 };
+//edit profile
+export const EditProfile = async (req, res) => {
+  try {
+    const { username, profilename, bio } = req.body;
+
+    if (bio && bio.length > 150) {
+      return res.status(400).json({ message: "Maximum bio length is 150" });
+    }
+    let profile = await EditProfileModel.findOne({ username });
+
+    if (profile) {
+      profile.profilename = profilename || profile.profilename;
+      profile.bio = bio || profile.bio;
+
+      await profile.save();
+      return res.status(200).json({ message: "Profile updated successfully", profile });
+    } else {
+      const newProfile = new EditProfileModel({ username, profilename, bio });
+      await newProfile.save();
+      return res.status(201).json({ message: "Profile created successfully", profile: newProfile });
+    }
+
+  } catch (error) {
+    console.error(error);
+    return res.status(500).json({ message: error.message });
+  }
+};
+

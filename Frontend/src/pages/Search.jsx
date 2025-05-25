@@ -60,11 +60,11 @@ const Search = () => {
         )}
 
         {loading ? (
-          <div className="flex justify-center items-center">
-            <div
-              className="w-12 h-12 border-4 border-t-blue-500 border-blue-300 rounded-full animate-spin"
-              aria-label="Loading"
-            ></div>
+          <div className="flex min-h-screen justify-center items-center">
+              <div>
+                   <div className="w-12 h-12 border-4 border-t-blue-500 border-blue-300 rounded-full animate-spin"  aria-label="Loading" ></div>
+                    <p>Loading....</p>
+              </div>
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">

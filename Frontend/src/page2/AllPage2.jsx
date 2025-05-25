@@ -10,6 +10,8 @@ import Feedback from './Feedback'
 import Login from './Login'
 import SignUp from './Sign'
 import VerifyOtp from './VerifyOTP'
+import EditProfile from './EditProfile'
+import Post from './Post'
 
 const AllPage2 = () => {
   return (
@@ -28,6 +30,8 @@ const AllPage2 = () => {
           <Route path="/Login" element={<Login/>} />
           <Route path="/Sign" element={<SignUp/>} />
            <Route path="/verify-otp" element={<VerifyOtp/>} />
+           <Route path="/myspace/profile/edit" element={<EditProfile/>} />
+           <Route path="/myspace/profile/post" element={<Post/>} />
        </Routes>
       </div>
     </Router>

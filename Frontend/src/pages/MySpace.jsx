@@ -9,7 +9,8 @@ import {jwtDecode} from "jwt-decode";
 const MySpace = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [username, setUsername] = useState("");
-
+  const [imageUrl, setImageUrl] = useState("https://img1.hotstarext.com/image/upload/w_200,h_200,c_fill/v2/feature/profile/38_jv.png");
+  
 useEffect(() => {
   const checkAuthAndSetUsername = async () => {
     const token = localStorage.getItem("token");
@@ -46,6 +47,26 @@ useEffect(() => {
   checkAuthAndSetUsername();
 }, []);
  
+
+ // img profile set
+ useEffect(() => {
+  const fetchImage = async () => {
+    try {
+      const res = await axios.get("http://localhost:8000/api/v1/form/latest", {
+        headers: {
+          Authorization: `Bearer ${localStorage.getItem("token")}`,
+        },
+      });
+      if (res.data.imageUrl) {
+        setImageUrl(res.data.imageUrl);
+      }
+    } catch (err) {
+      console.error("Could not fetch profile image:", err);
+    }
+  };
+
+  fetchImage();
+}, []);
   return (
     <div className="min-h-screen bg-black text-white">
       {!isLoggedIn ? (
@@ -92,8 +113,9 @@ useEffect(() => {
             <div className="flex gap-10 mt-4 ">
               <div className="relative w-25 h-25  rounded-full  border-4 border-white">
                 <a href="/myspace/profile">
+                {/* Profile img */}
                   <img
-                    src="https://img1.hotstarext.com/image/upload/w_200,h_200,c_fill/v2/feature/profile/38_jv.png" alt="profile"
+                    src={imageUrl} alt="profile"
                     className="w-full h-full object-cover rounded-full"
                   />
                   <MdCheck className="absolute bottom-1 right-0   text-black  bg-white rounded-full   text-3xl border border-gray-200" />

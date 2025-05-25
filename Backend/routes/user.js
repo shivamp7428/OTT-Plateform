@@ -1,5 +1,5 @@
 import express from 'express'
-import { Login, LogOut, Sendotp,   VerifyOTP} from '../controllers/user.js';
+import { EditProfile, Login, LogOut, Sendotp,   VerifyOTP} from '../controllers/user.js';
 import {auth} from './../Middleware/user.js';
 
 
@@ -17,6 +17,6 @@ router.get('/Auth', auth, (req, res) => {
 });
 
 router.get("/LogOut" , LogOut)
-
+router.post("/EditProfile" , EditProfile)
 
 export default router;

@@ -10,7 +10,7 @@ import path from 'path'
 import formRoutes from './routes/Form.js'
 import fs from 'fs';
 import { fileURLToPath } from 'url';
-
+import postRoutes from './routes/PostRoute.js'
 
 dotenv.config();
 connectDB();
@@ -40,7 +40,7 @@ app.use(session({
 app.use("/api/v1/MovieRoute" , MovieRouter);
 app.use("/api/v1/UserRoute" , UserRouter)
 app.use('/api/v1/form', formRoutes);
-
+app.use('/api/v1/posts', postRoutes);
 
 const PORT = process.env.PORT || 8000
 app.listen(PORT , ()=>{
