@@ -60,7 +60,7 @@ const images = [
 const Home = () => {
   const [movies, setMovies] = useState([]);
   const [Loading , setLoading] = useState(true);
-
+  const [currentIndex, setCurrentIndex] = useState(0);
  useEffect(() => {
   setLoading(true); 
 
@@ -77,7 +77,6 @@ const Home = () => {
 }, []);
 
   // Headers episode
-const [currentIndex, setCurrentIndex] = useState(0);
 
   const prevImage = () => {
     setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
@@ -105,7 +104,7 @@ const [currentIndex, setCurrentIndex] = useState(0);
       <div className="relative min-h-screen w-full bg-cover bg-center transition-all duration-500">
         <video
           className="absolute md:pl-7 top-0 left-0 w-full h-full object-cover"
-          src={currentImage.video}
+          src={currentImage.img}
           autoPlay
           muted
           loop
@@ -157,11 +156,11 @@ const [currentIndex, setCurrentIndex] = useState(0);
       {/* Movie List */}
       <div className="p-6 pt-0 text-white min-h-screen">
         <h1 className="font-bold text-2xl">Latest Movie</h1>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-1">
           {movies.map((movie) => (
             <div
               key={movie._id}
-              className="relative group bg-gray-800 border border-gray-700 rounded-lg overflow-hidden shadow hover:shadow-lg transition"
+              className="relative group bg-gray-800 border border-gray-700  overflow-hidden shadow hover:shadow-lg transition"
             >
               <img
                 src={movie.image?.url}

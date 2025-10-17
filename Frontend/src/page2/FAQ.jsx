@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { BsArrowDown, BsChevronDown, BsChevronUp } from "react-icons/bs";
+import Footer from "../component/Footer";
 
 const faqData = [
   {
@@ -90,6 +91,7 @@ const Faq = () => {
           </div>
         </div>
       </div>
+       <Footer />
     </>
   );
 };

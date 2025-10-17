@@ -12,6 +12,11 @@ import Hollywood from './Hollywood';
 import Tamil from './Tamil';
 import Telagu from './Telagu';
 import Profile from './Profile';
+import Movies from './Movies';
+import TV from './TV';
+import Spark from './Spark';
+import Music from './Music';
+
 
 const AllPage = () => {
 
@@ -23,10 +28,9 @@ const AllPage = () => {
         <Routes>
           <Route path="/Home" element={<Home />} />
           <Route path="/search" element={<Search />} />
-          <Route path="/tv" element={<div>📺 TV Page</div>} />
-          <Route path="/movies" element={<div>🎬 Movies Page</div>} />
-          <Route path="/sports" element={<div>🏃 Sports Page</div>} />
-          <Route path="/sparks" element={<div>⚡ Sparks Page</div>} />
+          <Route path="/tv" element={<TV/>} />
+          <Route path="/movies" element={<Movies/>} />
+          <Route path="/sparks" element={<Spark/>} />
           <Route path="/" element={<Categories />} />
           <Route path="/myspace" element={<MySpace />} />
            <Route path="/Hindi" element={<Hindi/>} />
@@ -35,8 +39,8 @@ const AllPage = () => {
            <Route path="/Tamil" element={<Tamil/>} />
            <Route path="/Telagu" element={<Telagu/>} />
            <Route path="/myspace/profile" element={<Profile/>} />
+           <Route path="/Music" element={<Music/>} />
         </Routes>
-        <Footer />
       </div>
     </Router>
   );

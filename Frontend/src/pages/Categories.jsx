@@ -1,5 +1,6 @@
 import React from 'react'
 import {ChevronRight} from 'lucide-react'
+import Footer from '../component/Footer'
 const Categories = () => {
   return (
    <>
@@ -7,11 +8,11 @@ const Categories = () => {
         <div>
           <h1 className='font-sans font-bold text-2xl mb-2 '>Browse</h1>
             <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4'>
-                <a href="#"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/Sparks.png" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
+                <a href="/sparks"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/Sparks.png" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
                 <a href="#"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/News.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
-                <a href="#"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/TV.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
-                <a href="#"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/feature/categories/Movie.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
-                <a href="#"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/Sports.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
+                <a href="/TV"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/discovery/PROD/browse-tray/TV.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
+                <a href="/movies"><img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/feature/categories/Movie.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
+                <a href="/Music"><img src="https://t4.ftcdn.net/jpg/06/17/97/21/360_F_617972169_bJvKWfAaDCaTTPYpW35pIaQVsycP4DML.jpg" alt="Browse" className='h-40 rounded-md transition-transform duration-300 hover:scale-110'/></a>
              </div>
           </div>
           <div>
@@ -81,6 +82,7 @@ const Categories = () => {
              </div>
           </div>
      </div>
+      <Footer />
    </>
   )
 }

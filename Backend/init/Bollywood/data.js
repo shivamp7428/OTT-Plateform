@@ -1071,29 +1071,29 @@ const MovieImg = [
      
     },
     {
-      title: "Raja Rajkumar",
+      title: "Hai Junoon",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://tse2.mm.bing.net/th?id=OIF.bpt1Mz0TsA6RX2UBl6mbrA&pid=Api&P=0&h=180",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1252/1747332421252-v",
       },
      
     },
     {
-      title: "Krrish 3",
+      title: "Arjun Reddy",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://tse1.mm.bing.net/th?id=OIF.JLR4t47TSJfjYn%2bl%2bJ4RBw&pid=Api&P=0&h=180",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/948/1714043640948-v",
       },
      
     },
     {
-      title: "Bang Bang",
+      title: "Bhoot Police",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://tse2.mm.bing.net/th?id=OIF.L4Y0HFjxNfA%2fGCCZCUQxcQ&pid=Api&P=0&h=180",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/3607/1710936753607-v",
       },
      
     },

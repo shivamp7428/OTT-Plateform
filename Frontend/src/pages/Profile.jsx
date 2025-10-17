@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 import { toast } from "react-toastify";
 import axios from "axios";
 import { jwtDecode } from "jwt-decode";
-import { HiOutlineDotsVertical } from "react-icons/hi";
 import { MdOutlineAddCircleOutline } from "react-icons/md";
 import { RxVideo } from "react-icons/rx";
-import { CiCamera } from "react-icons/ci";
+import { CiCamera } from "react-icons/ci"
+import { CiLogout } from "react-icons/ci";;
+import { useNavigate } from 'react-router-dom'
 
 const defaultImage = "https://as2.ftcdn.net/jpg/03/49/49/79/1000_F_349497933_Ly4im8BDmHLaLzgyKg2f2yZOvJjBtlw5.jpg";
 
@@ -15,6 +16,8 @@ const Profile = () => {
   const [profile, setProfile] = useState({ username: '', profilename: '', bio: '' });
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
+
+   const navigate = useNavigate()
 
   // Username fetch
   useEffect(() => {
@@ -103,14 +106,32 @@ const displayedUsername = profile.username || username;
   // Handle delete
   const handleDelete = (async(id)=>{
     try {
-           const res = await axios.delete(`http://localhostA:8000/api/v1/posts/delete/${id}`)
-           console.log(res.data)
-      toast.success("Post Deleted Successfully")
+           const res = await axios.delete(`http://localhost:8000/api/v1/posts/delete/${id}`)
+          toast.success("Post Deleted Successfully")
     } catch (error) {
-      console.log(error.response?.data || error.message)
       toast.error("Internal server error")
     }
   })
+
+  //Log out
+ const handleLogout = async () => {
+  try {
+    const res = await axios.get("http://localhost:8000/api/v1/UserRoute/LogOut", {
+      withCredentials: true,
+    });
+
+    if (res.status === 200) {
+      toast.success("Logout Successfully");
+      navigate("/myspace");
+    } else {
+      toast.error("Failed to logout");
+    }
+  } catch (error) {
+    console.error("Logout Error:", error);
+    toast.error("Internal server error");
+  }
+};
+
   return (
    <>
     <div className=' ml-80 mr-50 pt-15 flex gap-40 bg-black'>
@@ -118,7 +139,7 @@ const displayedUsername = profile.username || username;
         <img
           src={imageUrl}
           alt="profile"
-          className="w-full h-full object-cover rounded-full"
+          className="w-full h-full border border-gray-600 object-cover rounded-full"
         />
         <input
           type="file"
@@ -131,7 +152,7 @@ const displayedUsername = profile.username || username;
          <div className="flex gap-30  justify-center">
              <h1 className="text-white text-xl font-bold">{displayedUsername}</h1>
              <a href="/myspace/profile/post"><MdOutlineAddCircleOutline className="w-8 h-8"/></a>
-             <a href="#"><HiOutlineDotsVertical className="w-8 h-8"/></a>
+             <button onClick={handleLogout}><CiLogout className="w-8 h-8 cursor-pointer" /></button>
          </div>
          <div>
           <h1 className="mt-8 text-xl">@{profile.profilename || 'Profile name'}</h1>

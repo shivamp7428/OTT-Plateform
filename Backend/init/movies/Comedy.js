@@ -72,11 +72,11 @@ const MovieImg = [
      
     },
      {
-      title: "Husband Ki Biwi",
+      title: "Mere Husband Ki Biwi",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/603/1747206540603-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9859/1747206289859-v",
       },
      
     },
@@ -103,7 +103,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/2438/1734519272438-t",
+        url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg8mgsYyyPrCZW_gLu0kGY1o-mbJPURuaENQ&s",
       },
      
     },
@@ -112,7 +112,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6445/1734088396445-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/739/1734088420739-v",
       },
      
     },
@@ -139,7 +139,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7495/1720171337495-v",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6363/1741097636363-v",
       },
      
     },
@@ -189,3 +189,6 @@ const MovieImg = [
      
     },
 ]
+
+
+export default MovieImg;

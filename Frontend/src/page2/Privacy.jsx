@@ -1,5 +1,6 @@
 import React from "react";
 import { BsArrowDown } from "react-icons/bs";
+import Footer from "../component/Footer";
 
 const Privacy = () => {
   return (
@@ -95,6 +96,7 @@ const Privacy = () => {
           </div>
         </div>
       </div>
+       <Footer />
     </>
   );
 };

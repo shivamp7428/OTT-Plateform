@@ -3,3 +3,33 @@ body{
   color: white;
 }
 
+
+@keyframes gradientBorderFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-border-glow {
+  background: linear-gradient(
+    270deg,
+    #ff4b2b,
+    #ff416c,
+    #ff6ec4,
+    #40e0d0,
+    #1e90ff,
+    #ff4b2b
+  );
+  background-size: 400% 400%;
+  border: 2px solid transparent;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  animation: gradientBorderFlow 3s ease infinite;
+  transition: opacity 0.4s ease;
+}
+
+

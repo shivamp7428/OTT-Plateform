@@ -67,12 +67,12 @@ const Search = () => {
               </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-1">
             {moviesToDisplay.length > 0 ? (
               moviesToDisplay.map((movie) => (
                 <div
                   key={movie._id}
-                  className=" relative group bg-gray-800 border border-gray-700 rounded-lg overflow-hidden shadow hover:shadow-lg transition"
+                  className=" relative group bg-gray-800 border border-gray-700  overflow-hidden shadow hover:shadow-lg transition"
                 >
                   <img
                     src={movie.image?.url}
@@ -113,7 +113,7 @@ const Search = () => {
                       alt="Not Found"
                       className="h-30 w-30 mx-auto"
                     />
-                    No Movie Found
+                     Movie Not Found
                   </div>
                 </div>
               )

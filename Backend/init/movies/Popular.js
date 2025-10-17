@@ -4,7 +4,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/3858/1734512453858-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2983/1734512482983-v",
       },
      
     },
@@ -13,7 +13,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5769/1747301185769-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9623/1747301119623-v",
       },
      
     },
@@ -58,7 +58,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9539/1721790859539-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/84/1713415400084-v",
       },
      
     },
@@ -85,7 +85,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2912/1710936332912-v",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7587/1713534377587-v",
       },
      
     },
@@ -94,7 +94,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8045/1745614408045-t",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9923/1745614349923-v",
       },
      
     },
@@ -103,7 +103,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8045/1745614408045-t",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9759/1745511879759-v",
       },
      
     },
@@ -121,7 +121,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5469/1565469-v-eef84184a57a",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9893/1734512559893-v",
       },
      
     },
@@ -175,7 +175,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1019/1746774571019-v",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/3649/1711465823649-v",
       },
      
     },
@@ -193,7 +193,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6050/1721624386050-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/8291/1710929828291-v",
       },
      
     },
@@ -220,7 +220,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1738/1491738-v-c24f91763410",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7668/1710933777668-v",
       },
      
     },
@@ -234,3 +234,5 @@ const MovieImg = [
      
     },
 ]
+
+export default MovieImg;

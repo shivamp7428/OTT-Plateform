@@ -1,5 +1,6 @@
 import React from "react";
 import { BsArrowDown, BsFillCaretRightFill } from "react-icons/bs";
+import Footer from "../component/Footer";
 
 const Career = () => {
   return (
@@ -134,6 +135,7 @@ const Career = () => {
           </div>
         </div>
       </div>
+       <Footer />
     </>
   );
 };

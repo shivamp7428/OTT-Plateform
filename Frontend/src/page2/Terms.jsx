@@ -1,5 +1,6 @@
 import React from "react";
 import { BsArrowDown } from "react-icons/bs";
+import Footer from "../component/Footer";
 
 const Terms = () => {
   return (
@@ -108,6 +109,7 @@ const Terms = () => {
           </div>
         </div>
       </div>
+       <Footer />
     </>
   );
 };

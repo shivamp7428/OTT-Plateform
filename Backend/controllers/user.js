@@ -120,17 +120,38 @@ export const Login = async (req, res) => {
     return res.status(500).json({ Success: false, message: error.message });
   }
 };
+export const LogOut = async (req, res) => {
+  try {
+    const email = req.session?.user?.email;
 
-export const LogOut = async (req, res, next) => {
-  req.session.destroy(function(err) {
-    if (err) {
-      console.error('Error destroying session:', err);
-      return res.status(500).send('Logout failed');
+    if (!email) {
+      return res.status(200).json({ message: "No active session found" });
     }
-    res.clearCookie('connect.sid');
-    res.send('Logged out successfully');
-  });
+
+    await AuthModel.findOneAndDelete({ email });
+
+    req.session.destroy((err) => {
+      if (err) {
+        console.error("Session destruction error:", err);
+        return res.status(500).json({ message: "Logout failed" });
+      }
+
+      res.clearCookie("connect.sid", {
+        path: "/",
+        httpOnly: true,
+        sameSite: "lax", 
+        secure: process.env.NODE_ENV === "production",  
+      });
+
+      return res.status(200).json({ message: "Logged out successfully" });
+    });
+
+  } catch (error) {
+    console.error("Logout error:", error);
+    res.status(500).json({ message: "Internal Server Error" });
+  }
 };
+
 
 //Upload new user
 export const uploadImage = async (req, res) => {

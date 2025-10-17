@@ -3,17 +3,16 @@ import { NavLink } from 'react-router-dom';
 import { CircleUser, Popcorn, TvMinimal } from 'lucide-react';
 import { CiHome } from "react-icons/ci";
 import { IoIosSearch } from "react-icons/io";
-import { FaRunning } from "react-icons/fa";
 import { LiaVideoSolid } from "react-icons/lia";
 import { BiCategoryAlt } from "react-icons/bi";
-
+import { CiMusicNote1 } from "react-icons/ci";
 const Sidebar = () => {
   const menuItems = [
     { icon: <CiHome />, name: 'Home', path: '/Home' },
     { icon: <IoIosSearch />, name: 'Search', path: '/search' },
     { icon: <TvMinimal />, name: 'TV', path: '/tv' },
     { icon: <Popcorn />, name: 'Movies', path: '/movies' },
-    { icon: <FaRunning />, name: 'Sports', path: '/sports' },
+    { icon: <CiMusicNote1 />, name: 'Music', path: '/Music' },
     { icon: <LiaVideoSolid />, name: 'Sparks', path: '/sparks' },
     { icon: <BiCategoryAlt />, name: 'Categories', path: '/' },
     { icon: <CircleUser />, name: 'My Space', path: '/myspace' },

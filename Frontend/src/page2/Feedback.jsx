@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import Footer from "../component/Footer";
 
 const Feedback = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -78,6 +79,7 @@ const Feedback = () => {
           </button>
         </form>
       </div>
+       <Footer />
     </>
   );
 };

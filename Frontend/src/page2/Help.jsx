@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { BsArrowRightShort, BsSearch } from "react-icons/bs";
 import { MdSubscriptions, MdDevices, MdSecurity, MdHelp } from "react-icons/md";
+import Footer from "../component/Footer";
 
 const categories = [
   {
@@ -176,6 +177,7 @@ const HelpCentre = () => {
           Share Feedback
         </a>
       </div>
+       <Footer />
     </>
   );
 };

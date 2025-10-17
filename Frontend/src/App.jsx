@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import AllPage from './pages/AllPage';
 import AllPage2 from './page2/AllPage2';
 import { ToastContainer } from 'react-toastify';
+import All from './pages/Music/All';
 const App = () => {
-    const [isOnline, setIsOnline] = useState(navigator.onLine);
+  const [isOnline, setIsOnline] = useState(navigator.onLine);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -49,8 +50,10 @@ if (isLoading) {
 }
   return (
   <>
+   <All/>
    <AllPage2/>
    <AllPage/>
+   
      <ToastContainer 
         position="top-right"
         autoClose={3000}

@@ -22,7 +22,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2916/1721635752916-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/3261/1710950343261-v",
       },
      
     },
@@ -58,7 +58,7 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1801/1727946041801-v",
+        url: "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/5548/1625548-h-bea375721209",
       },
      
     },
@@ -72,11 +72,11 @@ const MovieImg = [
      
     },
       {
-      title: "Cadaver",
+      title: "Kathi",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5535/1375535-i-c13f1a8f99a8",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6826/1366826-i-e9a643771b6e",
       },
      
     },
@@ -85,16 +85,16 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/762/1712664910762-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5620/1713947615620-v",
       },
      
     },
       {
-      title: "Nigh Courier",
+      title: "Parking",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/762/1712664910762-i",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2845/1642845-v-ce798517b0ed",
       },
      
     },
@@ -117,3 +117,6 @@ const MovieImg = [
      
     },
 ]
+
+
+export default MovieImg;

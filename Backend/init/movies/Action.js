@@ -49,16 +49,16 @@ const MovieImg = [
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/506/1721630330506-t",
+        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/545/1710950210545-v",
       },
      
     },
        {
-      title: "Vikram Vedha",
+      title: "Maharaja",
       description: "Escape to this charming beachfront cottage for a relaxing getaway. Enjoy stunning ocean views and easy access to the beach.",
       image: {
         filename: "Movieimg",
-        url: "https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1160/1739444671160-vf",
+        url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXn7RAEB5p0VgEH642Z3C23m-8UojcZ8E2qg&s",
       },
      
     },
@@ -118,3 +118,6 @@ const MovieImg = [
     },
     
 ]
+
+
+export default MovieImg;

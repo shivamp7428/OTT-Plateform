@@ -11,7 +11,7 @@ import formRoutes from './routes/Form.js'
 import fs from 'fs';
 import { fileURLToPath } from 'url';
 import postRoutes from './routes/PostRoute.js'
-
+import songRouter from './routes/song.js'
 dotenv.config();
 connectDB();
 
@@ -33,15 +33,19 @@ app.use(morgan("combined"))
 app.use(session({
   secret:process.env.JWT_SECRET,
   resave: false,
-  saveUninitialized: true,
-  cookie: { secure: false }
+  saveUninitialized: false,
+  cookie: { 
+    secure: false,
+    httpOnly:true,
+    sameSite:'lax'
+   }
 }));
 
 app.use("/api/v1/MovieRoute" , MovieRouter);
 app.use("/api/v1/UserRoute" , UserRouter)
 app.use('/api/v1/form', formRoutes);
 app.use('/api/v1/posts', postRoutes);
-
+app.use("/api/v1/Song" , songRouter)
 const PORT = process.env.PORT || 8000
 app.listen(PORT , ()=>{
     console.log(`Server on port ${PORT}`)
